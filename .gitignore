@@ -1,0 +1,52 @@
+# OS/platform
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage*
+*.log
+
+# Environments/IDE
+.venv/
+venv/
+env/
+.vscode/
+.idea/
+
+# Project outputs & caches
+runs/
+tmp/
+result/
+
+# Data-heavy folders (do not commit raw datasets)
+data/models/image/
+data/models/deptonong_dataset/
+data/models/deptonong_dataset_1/
+
+# Large artifacts (videos, archives)
+*.avi
+*.mp4
+*.mov
+*.MOV
+*.mkv
+*.zip
+*.tar
+*.tar.gz
+
+# Model weights (keep out of repo; use LFS or external storage)
+models/*.pt
+models/*.onnx
+result/*.pt
+result/**/*.pt
+result/**/*.onnx
+
+# Checkpoints from training tools
+**/checkpoints/
+**/runs/**
+
+

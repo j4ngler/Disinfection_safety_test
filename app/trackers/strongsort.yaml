@@ -1,0 +1,21 @@
+tracker_type: strongsort
+
+# Matching / thresholds
+track_high_thresh: 0.6        # nâng để giảm track kém
+track_low_thresh: 0.1
+new_track_thresh: 0.7
+max_iou_distance: 0.7         # siết IOU để tránh ghép sai khi crowd
+match_thresh: 0.8
+
+# Track lifecycle
+max_age: 40                   # cho phép mất bám dài hơn
+n_init: 3
+nn_budget: 200                # tăng bộ nhớ ReID nội bộ
+
+# ReID nội bộ (không thay thế TorchReID)
+reid_weights: "models/osnet_x0_25_msmt17.pt"
+max_dist: 0.2                 # siết appearance của StrongSORT
+ema_alpha: 0.9
+mc_lambda: 0.995
+
+gmc_method: none

@@ -1,0 +1,31 @@
+# Core
+ultralytics
+opencv-python
+numpy
+shapely
+paho-mqtt
+psutil
+GPUtil
+onnxruntime
+
+# PyTorch
+torch
+torchvision
+torchreid
+
+# ML / plotting / utilities (used in benchmarks/tools)
+scikit-learn
+matplotlib
+scikit-image
+filterpy
+scipy
+
+# Imaging
+pillow
+
+# Data tools
+icrawler
+
+# LAP for assignment (Windows vs others)
+lapx; platform_system == "Windows"
+lap; platform_system != "Windows"
